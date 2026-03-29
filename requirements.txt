@@ -1,0 +1,9 @@
+deepforest
+streamlit
+opencv-python
+matplotlib
+pandas
+numpy
+pillow
+torch
+torchvision
